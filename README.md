@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Saikat! 👋
 
-<!--
-**saikat-ship-it/saikat-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Software Test Engineer | Automation QA | SDET
 
-Here are some ideas to get you started:
+I am a Senior Test Engineer with over 4 years of experience specializing in Manual and Automation Testing of complex CRM web applications. I build and maintain robust automation frameworks that ensure software quality and accelerate delivery pipelines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Core Tech Stack & Tools
+
+- **Languages:** Java, C#, JavaScript, SQL
+- **Automation Frameworks:** Selenium WebDriver, Playwright
+- **API Testing:** Postman, REST Assured
+- **CI/CD & DevOps:** Jenkins, GitHub Actions
+- **Methodologies:** Agile / Scrum, Defect Life Cycle, Regression Testing
+
+
+---
+
+📫 **How to reach me:** www.linkedin.com/in/saikatghosh1997 | 19saikatghosh97@gmail.com
